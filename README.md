@@ -85,7 +85,7 @@ http://localhost:3000
 Hosted Application:
 
 ```
-https://your-project-name.vercel.app
+https://educase-react-git-main-viveks-projects-ddcf6e18.vercel.app/
 ```
 
 ---

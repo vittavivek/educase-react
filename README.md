@@ -51,7 +51,7 @@ src
 Clone the repository:
 
 ```
-git clone https://github.com/YOUR_USERNAME/educase-react.git
+https://github.com/vittavivek/educase-react.git
 ```
 
 Navigate to the project folder:
